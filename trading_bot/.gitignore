@@ -1,0 +1,14 @@
+# Secrets - NEVER commit
+.env
+
+# Local stuff
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Your trading records (keep them safe locally / back them up - they are your tax records)
+logs/
+reports/
+
+# Downloaded price data cache
+data/
